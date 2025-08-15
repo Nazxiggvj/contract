@@ -71,22 +71,12 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      
-
-      {/* Hero Section */}
      
-
-      {/* How It Works Section */}
-      
-
-      {/* Comparison Section */}
       <section className="py-20 px-6 bg-gray-50">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-slate-800 text-center mb-16">Save your money & time</h2>
 
           <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            {/* Header Row */}
             <div className="grid grid-cols-3 gap-8 p-8 border-b border-gray-200">
               <div></div>
               <div className="text-center">
@@ -103,9 +93,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Comparison Rows */}
             <div className="divide-y divide-gray-200">
-              {/* Price */}
               <div className="grid grid-cols-3 gap-8 p-6 items-center">
                 <div className="flex items-center gap-3">
                   <div className="w-6 h-6 bg-gray-100 rounded flex items-center justify-center">
@@ -123,7 +111,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Speed */}
               <div className="grid grid-cols-3 gap-8 p-6 items-center">
                 <div className="flex items-center gap-3">
                   <div className="w-6 h-6 bg-gray-100 rounded flex items-center justify-center">
@@ -141,7 +128,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Availability */}
               <div className="grid grid-cols-3 gap-8 p-6 items-center">
                 <div className="flex items-center gap-3">
                   <div className="w-6 h-6 bg-gray-100 rounded flex items-center justify-center">
@@ -159,7 +145,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Control */}
               <div className="grid grid-cols-3 gap-8 p-6 items-center">
                 <div className="flex items-center gap-3">
                   <div className="w-6 h-6 bg-gray-100 rounded flex items-center justify-center">
@@ -177,7 +162,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Accuracy */}
               <div className="grid grid-cols-3 gap-8 p-6 items-center">
                 <div className="flex items-center gap-3">
                   <div className="w-6 h-6 bg-gray-100 rounded flex items-center justify-center">
@@ -196,7 +180,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* CTA Button */}
             <div className="p-8 text-center bg-gray-50">
               <Button className="bg-green-400 hover:bg-green-500 text-gray-900 px-12 py-4 text-lg font-semibold">
                 Start for free
@@ -206,11 +189,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Pricing Section */}
       <section className="py-20 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-4 gap-6">
-            {/* Pay as you go */}
             <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
               <h3 className="text-xl font-bold text-slate-800 mb-2">Pay as you go</h3>
               <div className="mb-4">
@@ -245,7 +226,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Light */}
             <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
               <h3 className="text-xl font-bold text-slate-800 mb-2">Light</h3>
               <div className="mb-4">
@@ -288,7 +268,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Pro - Popular */}
             <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm relative">
               <div className="absolute -top-3 right-4 bg-purple-600 text-white px-4 py-1 rounded-full text-xs font-semibold">
                 POPULAR
@@ -334,7 +313,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Enterprise */}
             <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
               <h3 className="text-xl font-bold text-slate-800 mb-2">Enterprise</h3>
               <div className="mb-4">
@@ -413,7 +391,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Testimonial 2 */}
             <div className="bg-slate-800 rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <img
@@ -438,7 +415,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Testimonial 3 */}
             <div className="bg-slate-800 rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <img

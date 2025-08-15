@@ -1,11 +1,15 @@
+"use client";
+
 import { Button } from "../components/ui/button"
 import { Upload, Star } from "lucide-react"
+import Modal from "./Modal";
+import { useState } from "react";
 
-export default function Home() {
+export default function Hero() {
+  const [isDemoOpen, setIsDemoOpen] = useState(false);
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="flex items-center justify-between px-6 py-4 bg-white">
+   <header className="flex items-center justify-between px-6 py-4 bg-white">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 bg-green-500 rounded-lg flex items-center justify-center">
             <span className="text-white font-bold text-lg">C</span>
@@ -14,26 +18,29 @@ export default function Home() {
         </div>
 
         <nav className="hidden md:flex items-center gap-8">
-          <a href="#" className="text-gray-600 hover:text-gray-900">
-            Try for free
-          </a>
-          <a href="#" className="text-gray-600 hover:text-gray-900">
-            Pricing
-          </a>
-          <a href="#" className="text-gray-600 hover:text-gray-900">
-            FAQ
-          </a>
+          <a href="#try" className="text-gray-600 hover:text-gray-900">Try for free</a>
+          <a href="#pricing" className="text-gray-600 hover:text-gray-900">Pricing</a>
+          <a href="#faq" className="text-gray-600 hover:text-gray-900">FAQ</a>
         </nav>
 
-        <div className="flex items-center gap-3">
-          <Button variant="outline" className="border-gray-300 bg-transparent">
+        <div className="flex items-center gap-4 ">
+          <Button
+            className="bg-green-400 hover:bg-green-500 text-gray-900 rounded-lg py-1 px-4"
+            onClick={() => setIsDemoOpen(true)}
+          >
             Book a demo
           </Button>
-          <Button className="bg-green-400 hover:bg-green-500 text-gray-900">Sign in</Button>
+          <Button
+            className="bg-green-400 hover:bg-green-500 text-gray-900 rounded-lg py-1 px-4"
+            onClick={() => alert("Redirect to Sign in page")}
+          >
+            Sign in
+          </Button>
         </div>
       </header>
 
-      {/* Hero Section */}
+      {isDemoOpen && <Modal onClose={() => setIsDemoOpen(false)} />}
+
       <main className="flex flex-col items-center px-6 py-16">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
@@ -51,7 +58,6 @@ export default function Home() {
           </p>
         </div>
 
-        {/* Upload Area */}
         <div className="w-full max-w-2xl">
           <div className="border-2 border-dashed border-purple-300 rounded-2xl p-16 text-center bg-white/50">
             <div className="flex justify-center mb-6 relative">
@@ -70,7 +76,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Awards Section */}
         <div className="flex flex-wrap items-center justify-center gap-8 mt-16 opacity-80">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 bg-red-500 rounded flex items-center justify-center">
@@ -112,7 +117,6 @@ export default function Home() {
         </div>
       </main>
 
-      {/* Testimonials Section */}
       <section className="bg-slate-900 py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-16">
@@ -120,7 +124,6 @@ export default function Home() {
           </h2>
 
           <div className="grid md:grid-cols-3 gap-8 mb-16">
-            {/* Testimonial 1 */}
             <div className="bg-slate-800 rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <img
@@ -146,7 +149,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Testimonial 2 */}
             <div className="bg-slate-800 rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <img
@@ -172,7 +174,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Testimonial 3 */}
             <div className="bg-slate-800 rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <img
@@ -199,7 +200,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Company Logos */}
           <div className="flex flex-wrap items-center justify-center gap-12 opacity-60">
             <div className="text-gray-400 font-semibold text-lg">LawFuel</div>
             <div className="flex items-center gap-2 text-gray-400">

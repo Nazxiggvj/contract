@@ -6,11 +6,12 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 export function Button({ variant = "default", children, ...props }: ButtonProps) {
-  const base = "px-4 py-2 rounded-lg font-semibold transition-colors";
+  const base = "px-4 py-2 rounded-lg font-semibold transition-all duration-200 ease-in-out";
+
   const styles =
     variant === "outline"
-      ? `${base} border border-gray-300 bg-transparent text-gray-900 hover:bg-gray-100`
-      : `${base} bg-green-400 text-gray-900 hover:bg-green-500`;
+      ? `${base} border-2 border-green-400 text-green-400 bg-white hover:bg-green-400 hover:text-white`
+      : `${base} bg-green-400 text-white hover:bg-green-500`;
 
   return (
     <button className={styles} {...props}>
